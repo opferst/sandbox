@@ -1,0 +1,4 @@
+receivers: {}
+processors: {}
+exporters: {}
+service: {}
